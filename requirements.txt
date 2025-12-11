@@ -1,0 +1,19 @@
+// admin
+register station
+- id, name, platformCount
+register trains
+ - trains -> name, description, (classes enum, prices, seats), station (time as well)
+
+train(index), station, day, arrival_time, departure_time, platformID
+
+price calculation strategy (class, distance)
+
+booking
+ - num of passengers
+ - description
+ - amount
+
+payment
+ - strategy
+ - amount
+ - pay
